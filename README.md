@@ -1,114 +1,98 @@
-<p align="center">
-  <img src="./assets/japan-banner.png" width="100%" alt="Japanese woodblock-inspired banner for Shivankar Mehta, with Mount Fuji, an indigo cityscape, and a vermilion sun.">
-</p>
-
-<h1 align="center">シヴァンカル・メータ · Shivankar Mehta</h1>
-
-<p align="center">
-  <strong>Senior Software Engineer（チーフ）</strong><br>
-  Standard Force Corporation · 日本 / Japan
+<p align="right">
+  <a href="https://github.com/ShivankarMehta"><img src="./assets/language-en-active.png" width="94" height="29" alt="English"></a>
+  <a href="https://github.com/ShivankarMehta/ShivankarMehta/blob/main/README.ja.md"><img src="./assets/language-ja.png" width="94" height="29" alt="日本語"></a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shivankar-mehta-058b29207/"><img src="https://img.shields.io/badge/LinkedIn-16354A?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://shivankarportfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-A43B29?style=flat-square" alt="Portfolio · ポートフォリオ"></a>
-  <a href="mailto:shivankarmehta60@gmail.com"><img src="https://img.shields.io/badge/Email-16354A?style=flat-square" alt="Email · お問い合わせ"></a>
+  <img src="./assets/japan-banner.png" width="100%" alt="Mount Fuji and an indigo cityscape in a Japanese woodblock-inspired banner.">
+</p>
+
+<h1 align="center">Shivankar Mehta</h1>
+
+<p align="center">
+  <strong>Senior Software Engineer</strong><br>
+  Standard Force Corporation · Japan
 </p>
 
 <p align="center">
-  <a href="#about">自己紹介 / About</a>
+  <a href="https://www.linkedin.com/in/shivankar-mehta-058b29207/">LinkedIn</a>
   &nbsp;·&nbsp;
-  <a href="#work">開発実績 / Work</a>
+  <a href="https://shivankarportfolio.netlify.app/">Portfolio</a>
   &nbsp;·&nbsp;
-  <a href="#projects">個人開発 / Projects</a>
+  <a href="mailto:shivankarmehta60@gmail.com">Email</a>
+</p>
+
+<p align="center">
+  <a href="#about">About</a>
   &nbsp;·&nbsp;
-  <a href="#tools">技術 / Stack</a>
+  <a href="#work">Work</a>
+  &nbsp;·&nbsp;
+  <a href="#projects">Projects</a>
+  &nbsp;·&nbsp;
+  <a href="#tools">Tools</a>
 </p>
 
 ---
 
 <a name="about"></a>
 
+## About
 
-## 自己紹介｜About
+I build enterprise software for construction teams in Japan, including AI document assistants, multi-server data pipelines, and operational dashboards. I studied Mechanical Engineering at IIT (ISM) Dhanbad.
 
-日本の Standard Force Corporation で、建設業向けの業務システム、AI文書検索、データ連携基盤を開発しています。インド工科大学ダンバード校（IIT ISM）で機械工学を学び、日本でソフトウェアエンジニアとしてのキャリアをスタートしました。
-
-I build enterprise software for construction teams in Japan, including document assistants, multi-server data pipelines, and operational dashboards. I studied Mechanical Engineering at IIT (ISM) Dhanbad.
-
-## 受賞歴｜Recognition
+## Recognition
 
 <p align="center">
-  <img src="./assets/awards-panel.png" width="100%" alt="2026 Outstanding Employee Award (優秀社員賞) and 2025 President’s Award (社長賞), LTÜ / Standard Force Corporation.">
+  <img src="./assets/awards-en.png" width="100%" alt="2026 Outstanding Employee Award and 2025 President’s Award">
 </p>
 
 <a name="work"></a>
 
+## Work
 
-## 開発実績｜Engineering work
-
-- **AI文書アシスタント · AI Document Assistant**\
-
-  文書・表計算・画像・音声を対象に、自然言語で検索・質問できる仕組みを開発。OCR、ベクトル検索、バックグラウンド処理を組み合わせ、回答を逐次表示。\
-
-  *Built a document assistant with OCR, vector search, background processing, and streamed answers.*
-
-- **データ連携基盤 · Distributed MySQL ETL**\
-
-  SSHトンネルと定期バッチ処理で、4つのリモートデータベースを中央のデータウェアハウスに統合。Dockerを使ったデプロイの運用を担当し、所要時間を **60%短縮**。\
-
-  *Consolidated four remote databases and cut deployment time by **60%**.*
-
-- **SQL一括実行ツール · Centralized MySQL Query Runner**\
-
-  同一スキーマを持つ複数のデータベースに対し、一つの画面からSQLを実行し、結果を確認できるツールを開発。手作業を **約80%削減**。\
-
-  *Built a shared SQL interface that reduced manual query execution effort by **about 80%**.*
-
-- **建設業向け業務システム · Construction management and reporting**\
-
-  5社向けに予算アラート、財務管理、コンプライアンス監視を提供。Redisキャッシュの導入により、レポート画面の負荷を **40%削減**。\
-
-  *Delivered reporting and controls for five client organizations and reduced dashboard load by **40%** with Redis caching.*
+- **AI Document Assistant** — Built natural-language search and chat for documents, spreadsheets, images, and audio using OCR, vector search, background jobs, and streamed answers.
+- **Distributed MySQL ETL** — Consolidated four remote databases with SSH tunnels and scheduled batches. Managed Docker deployments and cut deployment time by **60%**.
+- **Centralized MySQL Query Runner** — Built one interface for SQL across databases with matching schemas, reducing manual query execution effort by **about 80%**.
+- **Construction management and reporting** — Delivered budget alerts, financial tracking, and compliance monitoring for five client organizations. Reduced dashboard load by **40%** with Redis caching.
 
 <a name="projects"></a>
 
-## 個人開発｜Project gallery
+## Projects
 
 <table>
 <tr>
-  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/DBanalyzer"><img src="./assets/card-database.png" width="400" alt="Open Database Analyzer on GitHub"></a><br><sub lang="ja">スキーマ検索・データ品質チェック・AI向けエクスポート</sub></td>
-  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/Langraphchat-"><img src="./assets/card-langgraph.png" width="400" alt="Open LangGraph Chat on GitHub"></a><br><sub lang="ja">LangGraphでチャットの処理フローを試作</sub></td>
+  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/DBanalyzer"><img src="./assets/card-database-en.png" width="400" alt="Database Analyzer"></a><br><sub>Browse schemas, check data quality, and export schema context for AI tools.</sub></td>
+  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/Langraphchat-"><img src="./assets/card-langgraph-en.png" width="400" alt="LangGraph Chat"></a><br><sub>A chat prototype exploring LangGraph workflows.</sub></td>
 </tr>
 </table>
 
-### 過去の制作｜Earlier projects
+### Earlier projects
 
 <table>
 <tr>
-  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/Doc_socket.io-quill"><img src="./assets/card-editor.png" width="400" alt="Open Collaborative Editor on GitHub"></a><br><sub lang="ja">QuillとSocket.IOを使った文書の共同編集</sub></td>
-  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/Webhook-Polling-webSocket"><img src="./assets/card-realtime.png" width="400" alt="Open Real-Time Communication Examples on GitHub"></a><br><sub lang="ja">Webhook・ポーリング・WebSocketの実装例</sub></td>
+  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/Doc_socket.io-quill"><img src="./assets/card-editor-en.png" width="400" alt="Collaborative Editor"></a><br><sub>Document collaboration with Quill and Socket.IO.</sub></td>
+  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/Webhook-Polling-webSocket"><img src="./assets/card-realtime-en.png" width="400" alt="Real-Time Communication"></a><br><sub>Webhook, polling, and WebSocket examples.</sub></td>
 </tr>
 <tr>
-  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/microservice_code_snippet_project"><img src="./assets/card-snippets.png" width="400" alt="Open Code Snippet App on GitHub"></a><br><sub lang="ja">コードとコメントを別サービスで扱うNode.jsアプリ</sub></td>
-  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/nodeauth_complete"><img src="./assets/card-auth.png" width="400" alt="Open Node.js Authentication on GitHub"></a><br><sub lang="ja">Node.jsで認証とアクセス制御を実装</sub></td>
+  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/microservice_code_snippet_project"><img src="./assets/card-snippets-en.png" width="400" alt="Code Snippet App"></a><br><sub>Node.js microservices for snippets and comments.</sub></td>
+  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/nodeauth_complete"><img src="./assets/card-auth-en.png" width="400" alt="Node.js Authentication"></a><br><sub>Authentication and access control in Node.js.</sub></td>
 </tr>
 </table>
 
 <a name="tools"></a>
 
-## 技術スタック｜Tools
+## Tools
 
-- **Web開発・API** · React, Next.js, Node.js, Express
-- **データ基盤** · PostgreSQL, MySQL, Redis, pgvector, ETL
-- **文書AI** · RAG, LangChain, Gemini, OCR, pg-boss
-- **開発・運用** · Docker, CI/CD, Linux
+- **Web and APIs** · React, Next.js, Node.js, Express
+- **Data engineering** · PostgreSQL, MySQL, Redis, pgvector, ETL
+- **Document AI** · RAG, LangChain, Gemini, OCR, pg-boss
+- **Delivery** · Docker, CI/CD, Linux
 
 <details>
-<summary>これまでの経験｜Earlier experience</summary>
+<summary>Earlier experience</summary>
 
-- **フルスタック開発インターン · LTÜ, Japan** — Built a supply-chain dashboard for three internal teams, reducing manual reporting time by **50%**.
-- **フロントエンド開発インターン · Urban Reach and Fynii, India** — Built sales-management and tutor-matching features.
-- **HACKFEST 2022 · 上位5チーム** — Built a classroom prototype with live video, automated attendance, and transcription.
+- **Full-stack development intern · LTÜ, Japan** — Built a supply-chain dashboard for three teams, reducing manual reporting time by **50%**.
+- **Frontend internships · Urban Reach and Fynii, India** — Built sales-management and tutor-matching features.
+- **HACKFEST 2022 · Top 5** — Built a classroom prototype with live video, automated attendance, and transcription.
 
 </details>

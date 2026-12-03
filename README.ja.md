@@ -1,4 +1,11 @@
-<p align="right"><a href="https://github.com/ShivankarMehta">English</a> · <strong>日本語</strong></p>
+<p align="right">
+  <a href="https://github.com/ShivankarMehta"><img src="./assets/language-en.png" width="94" height="29" alt="English"></a>
+  <a href="https://github.com/ShivankarMehta/ShivankarMehta/blob/main/README.ja.md"><img src="./assets/language-ja-active.png" width="94" height="29" alt="日本語"></a>
+</p>
+
+<p align="center">
+  <img src="./assets/japan-banner.png" width="100%" alt="富士山と藍色の街並みを描いた木版画風のバナー。">
+</p>
 
 <h1 align="center">🗻 シヴァンカル・メータ</h1>
 
@@ -35,9 +42,9 @@
 
 ## 受賞歴
 
-> [!NOTE]
-> **2026年 優秀社員賞**<br>
-> **2025年 社長賞**
+<p align="center">
+  <img src="./assets/awards-ja.png" width="100%" alt="2026年 優秀社員賞、2025年 社長賞">
+</p>
 
 <a name="projects"></a>
 
@@ -45,16 +52,16 @@
 
 <table>
 <tr>
-<td width="50%" valign="top"><sub>文書AI</sub><br><strong>CHiE · 文書インテリジェンス</strong><p>数GB規模のPDFの再開可能な取り込み、意味検索、資料に基づくAIチャット。</p><a href="https://shivankarportfolio.netlify.app/#case-studies">ポートフォリオの事例を見る</a></td>
-<td width="50%" valign="top"><sub>データ連携</sub><br><strong>分散ETL基盤</strong><p>SSHトンネルと定期同期で4つのリモートMySQLデータベースを統合。</p><a href="https://shivankarportfolio.netlify.app/#case-studies">ポートフォリオの事例を見る</a></td>
+<td width="50%" valign="top"><a href="https://shivankarportfolio.netlify.app/#case-studies"><img src="./assets/card-chie-ja.png" width="400" alt="CHiE · 文書インテリジェンス"></a><p>数GB規模のPDFの再開可能な取り込み、意味検索、資料に基づくAIチャット。</p><a href="https://shivankarportfolio.netlify.app/#case-studies">ポートフォリオの事例を見る</a></td>
+<td width="50%" valign="top"><a href="https://shivankarportfolio.netlify.app/#case-studies"><img src="./assets/card-etl-ja.png" width="400" alt="分散ETL基盤"></a><p>SSHトンネルと定期同期で4つのリモートMySQLデータベースを統合。</p><a href="https://shivankarportfolio.netlify.app/#case-studies">ポートフォリオの事例を見る</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><sub>業務システム</sub><br><strong>建設業務管理システム</strong><p>5社向けの予算アラート、財務管理、コンプライアンス監視。</p><a href="https://shivankarportfolio.netlify.app/#case-studies">ポートフォリオの事例を見る</a></td>
-<td width="50%" valign="top"><sub>読み取り専用データアクセス</sub><br><strong>業務データベースMCPサーバー</strong><p>読み取り専用のMCPとREST APIを通じ、日英の自然言語で業務データを参照。</p><a href="https://shivankarportfolio.netlify.app/#case-studies">ポートフォリオの事例を見る</a></td>
+<td width="50%" valign="top"><a href="https://shivankarportfolio.netlify.app/#case-studies"><img src="./assets/card-construction-ja.png" width="400" alt="建設業務管理システム"></a><p>5社向けの予算アラート、財務管理、コンプライアンス監視。</p><a href="https://shivankarportfolio.netlify.app/#case-studies">ポートフォリオの事例を見る</a></td>
+<td width="50%" valign="top"><a href="https://shivankarportfolio.netlify.app/#case-studies"><img src="./assets/card-business-mcp-ja.png" width="400" alt="業務データベースMCPサーバー"></a><p>読み取り専用のMCPとREST APIを通じ、日英の自然言語で業務データを参照。</p><a href="https://shivankarportfolio.netlify.app/#case-studies">ポートフォリオの事例を見る</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><sub>データベース</sub><br><strong>データベース分析ツール</strong><p>スキーマの検索、データ品質チェック、AIツール向けの情報出力。</p><a href="https://github.com/ShivankarMehta/DBanalyzer">GitHub</a></td>
-<td width="50%" valign="top"><sub>リアルタイム共同編集</sub><br><strong>共同編集エディター</strong><p>QuillとSocket.IOを使ったリアルタイム文書共同編集の試作。</p><a href="https://github.com/ShivankarMehta/Doc_socket.io-quill">GitHub</a></td>
+<td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/DBanalyzer"><img src="./assets/card-database-ja.png" width="400" alt="データベース分析ツール"></a><p>スキーマの検索、データ品質チェック、AIツール向けの情報出力。</p><a href="https://github.com/ShivankarMehta/DBanalyzer">GitHub</a></td>
+<td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/Doc_socket.io-quill"><img src="./assets/card-editor-ja.png" width="400" alt="共同編集エディター"></a><p>QuillとSocket.IOを使ったリアルタイム文書共同編集の試作。</p><a href="https://github.com/ShivankarMehta/Doc_socket.io-quill">GitHub</a></td>
 </tr>
 </table>
 

@@ -1,4 +1,11 @@
-<p align="right"><strong>English</strong> · <a href="https://github.com/ShivankarMehta/ShivankarMehta/blob/main/README.ja.md">日本語</a></p>
+<p align="right">
+  <a href="https://github.com/ShivankarMehta"><img src="./assets/language-en-active.png" width="94" height="29" alt="English"></a>
+  <a href="https://github.com/ShivankarMehta/ShivankarMehta/blob/main/README.ja.md"><img src="./assets/language-ja.png" width="94" height="29" alt="日本語"></a>
+</p>
+
+<p align="center">
+  <img src="./assets/japan-banner.png" width="100%" alt="Mount Fuji and an indigo cityscape in a Japanese woodblock-inspired banner.">
+</p>
 
 <h1 align="center">🗻 Shivankar Mehta</h1>
 
@@ -35,9 +42,9 @@ I build enterprise software for construction teams in Japan, including AI docume
 
 ## Recognition
 
-> [!NOTE]
-> **2026 · Outstanding Employee Award**<br>
-> **2025 · President’s Award**
+<p align="center">
+  <img src="./assets/awards-en.png" width="100%" alt="2026 Outstanding Employee Award and 2025 President’s Award">
+</p>
 
 <a name="projects"></a>
 
@@ -45,16 +52,16 @@ I build enterprise software for construction teams in Japan, including AI docume
 
 <table>
 <tr>
-<td width="50%" valign="top"><sub>DOCUMENT INTELLIGENCE</sub><br><strong>CHiE · Document Intelligence</strong><p>Resumable multi-GB PDF ingestion, semantic retrieval, and grounded AI chat.</p><a href="https://shivankarportfolio.netlify.app/#case-studies">Portfolio case studies</a></td>
-<td width="50%" valign="top"><sub>DATA INTEGRATION</sub><br><strong>Distributed ETL Pipeline</strong><p>Unified four remote MySQL databases through SSH tunnels and scheduled synchronization.</p><a href="https://shivankarportfolio.netlify.app/#case-studies">Portfolio case studies</a></td>
+<td width="50%" valign="top"><a href="https://shivankarportfolio.netlify.app/#case-studies"><img src="./assets/card-chie-en.png" width="400" alt="CHiE · Document Intelligence"></a><p>Resumable multi-GB PDF ingestion, semantic retrieval, and grounded AI chat.</p><a href="https://shivankarportfolio.netlify.app/#case-studies">Portfolio case studies</a></td>
+<td width="50%" valign="top"><a href="https://shivankarportfolio.netlify.app/#case-studies"><img src="./assets/card-etl-en.png" width="400" alt="Distributed ETL Pipeline"></a><p>Unified four remote MySQL databases through SSH tunnels and scheduled synchronization.</p><a href="https://shivankarportfolio.netlify.app/#case-studies">Portfolio case studies</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><sub>ENTERPRISE SOFTWARE</sub><br><strong>Construction Management System</strong><p>Budget alerts, financial tracking, and compliance monitoring for five client organizations.</p><a href="https://shivankarportfolio.netlify.app/#case-studies">Portfolio case studies</a></td>
-<td width="50%" valign="top"><sub>READ-ONLY DATA ACCESS</sub><br><strong>Business Database MCP Server</strong><p>Bilingual natural-language access to operational data through read-only MCP and REST endpoints.</p><a href="https://shivankarportfolio.netlify.app/#case-studies">Portfolio case studies</a></td>
+<td width="50%" valign="top"><a href="https://shivankarportfolio.netlify.app/#case-studies"><img src="./assets/card-construction-en.png" width="400" alt="Construction Management System"></a><p>Budget alerts, financial tracking, and compliance monitoring for five client organizations.</p><a href="https://shivankarportfolio.netlify.app/#case-studies">Portfolio case studies</a></td>
+<td width="50%" valign="top"><a href="https://shivankarportfolio.netlify.app/#case-studies"><img src="./assets/card-business-mcp-en.png" width="400" alt="Business Database MCP Server"></a><p>Bilingual natural-language access to operational data through read-only MCP and REST endpoints.</p><a href="https://shivankarportfolio.netlify.app/#case-studies">Portfolio case studies</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><sub>DATABASE TOOLING</sub><br><strong>Database Analyzer</strong><p>Search schemas, check data quality, and export schema context for AI tools.</p><a href="https://github.com/ShivankarMehta/DBanalyzer">GitHub</a></td>
-<td width="50%" valign="top"><sub>REAL-TIME COLLABORATION</sub><br><strong>Collaborative Editor</strong><p>A Quill and Socket.IO prototype for real-time document editing.</p><a href="https://github.com/ShivankarMehta/Doc_socket.io-quill">GitHub</a></td>
+<td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/DBanalyzer"><img src="./assets/card-database-en.png" width="400" alt="Database Analyzer"></a><p>Search schemas, check data quality, and export schema context for AI tools.</p><a href="https://github.com/ShivankarMehta/DBanalyzer">GitHub</a></td>
+<td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/Doc_socket.io-quill"><img src="./assets/card-editor-en.png" width="400" alt="Collaborative Editor"></a><p>A Quill and Socket.IO prototype for real-time document editing.</p><a href="https://github.com/ShivankarMehta/Doc_socket.io-quill">GitHub</a></td>
 </tr>
 </table>
 

@@ -40,8 +40,6 @@ I began my full-time engineering career in Japan after studying Mechanical Engin
 ## 制作 · Public projects
 
 - **[Database Analyzer](https://github.com/ShivankarMehta/DBanalyzer)** — Browse and search database schemas, run data quality checks, and export schema context for AI tools.
-- **[CampusOS](https://github.com/ShivankarMehta/Student-Information-system)** — School management system covering attendance, exams, fees, and role-based portals.
-- **[Leads](https://github.com/ShivankarMehta/Leads)** — Tracks software internships and graduate opportunities from public feeds, with direct application links and application tracking.
 - **[LangGraph Chat](https://github.com/ShivankarMehta/Langraphchat-)** — A chat project exploring LangGraph workflows.
 
 ## 技術 · Tools I work with

@@ -1,11 +1,4 @@
-<p align="right">
-  <a href="https://github.com/ShivankarMehta"><img src="./assets/language-en.png" width="94" height="29" alt="English"></a>
-  <a href="https://github.com/ShivankarMehta/ShivankarMehta/blob/main/README.ja.md"><img src="./assets/language-ja-active.png" width="94" height="29" alt="日本語"></a>
-</p>
-
-<p align="center">
-  <img src="./assets/japan-banner.png" width="100%" alt="富士山と藍色の街並みを描いた木版画風のバナー。">
-</p>
+<p align="right"><a href="https://github.com/ShivankarMehta">English</a> · <strong>日本語</strong></p>
 
 <h1 align="center">シヴァンカル・メータ</h1>
 
@@ -42,9 +35,7 @@
 
 ## 受賞歴
 
-<p align="center">
-  <img src="./assets/awards-ja.png" width="100%" alt="2026年 優秀社員賞、2025年 社長賞">
-</p>
+<p><strong>2026年 · 優秀社員賞</strong><br><strong>2025年 · 社長賞</strong></p>
 
 <a name="work"></a>
 
@@ -59,25 +50,15 @@
 
 ## 個人開発
 
-<table>
-<tr>
-  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/DBanalyzer"><img src="./assets/card-database-ja.png" width="400" alt="データベース分析"></a><br><sub>スキーマ検索・データ品質チェック・AI向けエクスポート</sub></td>
-  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/Langraphchat-"><img src="./assets/card-langgraph-ja.png" width="400" alt="チャット実装"></a><br><sub>LangGraphを使ったチャット処理の試作</sub></td>
-</tr>
-</table>
+<details><summary><strong>データベース分析</strong></summary><p>スキーマ検索・データ品質チェック・AI向けエクスポート</p><p><a href="https://github.com/ShivankarMehta/DBanalyzer">リポジトリを見る</a></p></details>
+<details><summary><strong>チャット実装</strong></summary><p>LangGraphを使ったチャット処理の試作</p><p><a href="https://github.com/ShivankarMehta/Langraphchat-">リポジトリを見る</a></p></details>
 
 ### 過去の制作
 
-<table>
-<tr>
-  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/Doc_socket.io-quill"><img src="./assets/card-editor-ja.png" width="400" alt="共同編集エディター"></a><br><sub>QuillとSocket.IOを使った文書の共同編集</sub></td>
-  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/Webhook-Polling-webSocket"><img src="./assets/card-realtime-ja.png" width="400" alt="リアルタイム通信"></a><br><sub>Webhook・ポーリング・WebSocketの実装例</sub></td>
-</tr>
-<tr>
-  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/microservice_code_snippet_project"><img src="./assets/card-snippets-ja.png" width="400" alt="コード共有アプリ"></a><br><sub>スニペットとコメントを別サービスで扱うNode.jsアプリ</sub></td>
-  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/nodeauth_complete"><img src="./assets/card-auth-ja.png" width="400" alt="認証・認可"></a><br><sub>Node.jsを使った認証とアクセス制御の実装</sub></td>
-</tr>
-</table>
+<details><summary><strong>共同編集エディター</strong></summary><p>QuillとSocket.IOを使った文書の共同編集</p><p><a href="https://github.com/ShivankarMehta/Doc_socket.io-quill">リポジトリを見る</a></p></details>
+<details><summary><strong>リアルタイム通信</strong></summary><p>Webhook・ポーリング・WebSocketの実装例</p><p><a href="https://github.com/ShivankarMehta/Webhook-Polling-webSocket">リポジトリを見る</a></p></details>
+<details><summary><strong>コード共有アプリ</strong></summary><p>スニペットとコメントを別サービスで扱うNode.jsアプリ</p><p><a href="https://github.com/ShivankarMehta/microservice_code_snippet_project">リポジトリを見る</a></p></details>
+<details><summary><strong>認証・認可</strong></summary><p>Node.jsを使った認証とアクセス制御の実装</p><p><a href="https://github.com/ShivankarMehta/nodeauth_complete">リポジトリを見る</a></p></details>
 
 <a name="tools"></a>
 

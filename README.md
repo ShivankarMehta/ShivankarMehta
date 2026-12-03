@@ -1,11 +1,4 @@
-<p align="right">
-  <a href="https://github.com/ShivankarMehta"><img src="./assets/language-en-active.png" width="94" height="29" alt="English"></a>
-  <a href="https://github.com/ShivankarMehta/ShivankarMehta/blob/main/README.ja.md"><img src="./assets/language-ja.png" width="94" height="29" alt="日本語"></a>
-</p>
-
-<p align="center">
-  <img src="./assets/japan-banner.png" width="100%" alt="Mount Fuji and an indigo cityscape in a Japanese woodblock-inspired banner.">
-</p>
+<p align="right"><strong>English</strong> · <a href="https://github.com/ShivankarMehta/ShivankarMehta/blob/main/README.ja.md">日本語</a></p>
 
 <h1 align="center">Shivankar Mehta</h1>
 
@@ -42,9 +35,7 @@ I build enterprise software for construction teams in Japan, including AI docume
 
 ## Recognition
 
-<p align="center">
-  <img src="./assets/awards-en.png" width="100%" alt="2026 Outstanding Employee Award and 2025 President’s Award">
-</p>
+<p><strong>2026 · Outstanding Employee Award</strong><br><strong>2025 · President&#8217;s Award</strong></p>
 
 <a name="work"></a>
 
@@ -59,25 +50,15 @@ I build enterprise software for construction teams in Japan, including AI docume
 
 ## Projects
 
-<table>
-<tr>
-  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/DBanalyzer"><img src="./assets/card-database-en.png" width="400" alt="Database Analyzer"></a><br><sub>Browse schemas, check data quality, and export schema context for AI tools.</sub></td>
-  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/Langraphchat-"><img src="./assets/card-langgraph-en.png" width="400" alt="LangGraph Chat"></a><br><sub>A chat prototype exploring LangGraph workflows.</sub></td>
-</tr>
-</table>
+<details><summary><strong>Database Analyzer</strong></summary><p>Browse schemas, check data quality, and export schema context for AI tools.</p><p><a href="https://github.com/ShivankarMehta/DBanalyzer">View repository</a></p></details>
+<details><summary><strong>LangGraph Chat</strong></summary><p>A chat prototype exploring LangGraph workflows.</p><p><a href="https://github.com/ShivankarMehta/Langraphchat-">View repository</a></p></details>
 
 ### Earlier projects
 
-<table>
-<tr>
-  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/Doc_socket.io-quill"><img src="./assets/card-editor-en.png" width="400" alt="Collaborative Editor"></a><br><sub>Document collaboration with Quill and Socket.IO.</sub></td>
-  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/Webhook-Polling-webSocket"><img src="./assets/card-realtime-en.png" width="400" alt="Real-Time Communication"></a><br><sub>Webhook, polling, and WebSocket examples.</sub></td>
-</tr>
-<tr>
-  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/microservice_code_snippet_project"><img src="./assets/card-snippets-en.png" width="400" alt="Code Snippet App"></a><br><sub>Node.js microservices for snippets and comments.</sub></td>
-  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/nodeauth_complete"><img src="./assets/card-auth-en.png" width="400" alt="Node.js Authentication"></a><br><sub>Authentication and access control in Node.js.</sub></td>
-</tr>
-</table>
+<details><summary><strong>Collaborative Editor</strong></summary><p>Document collaboration with Quill and Socket.IO.</p><p><a href="https://github.com/ShivankarMehta/Doc_socket.io-quill">View repository</a></p></details>
+<details><summary><strong>Real-Time Communication</strong></summary><p>Webhook, polling, and WebSocket examples.</p><p><a href="https://github.com/ShivankarMehta/Webhook-Polling-webSocket">View repository</a></p></details>
+<details><summary><strong>Code Snippet App</strong></summary><p>Node.js microservices for snippets and comments.</p><p><a href="https://github.com/ShivankarMehta/microservice_code_snippet_project">View repository</a></p></details>
+<details><summary><strong>Node.js Authentication</strong></summary><p>Authentication and access control in Node.js.</p><p><a href="https://github.com/ShivankarMehta/nodeauth_complete">View repository</a></p></details>
 
 <a name="tools"></a>
 

@@ -1,10 +1,10 @@
 <p align="right"><strong>English</strong> · <a href="https://github.com/ShivankarMehta/ShivankarMehta/blob/main/README.ja.md">日本語</a></p>
 
-<h1 align="center">Shivankar Mehta</h1>
+<h1 align="center">🗻 Shivankar Mehta</h1>
 
 <p align="center">
   <strong>Senior Software Engineer</strong><br>
-  Standard Force Corporation · Japan
+  Standard Force Corporation · Japan<br><em>Building software for construction teams</em>
 </p>
 
 <p align="center">
@@ -35,11 +35,21 @@ I build enterprise software for construction teams in Japan, including AI docume
 
 ## Recognition
 
-<p><strong>2026 · Outstanding Employee Award</strong><br><strong>2025 · President&#8217;s Award</strong></p>
+> [!NOTE]
+> **2026 · Outstanding Employee Award**<br>
+> **2025 · President’s Award**
 
 <a name="work"></a>
 
 ## Work
+
+<table>
+<tr>
+<td align="center" width="33%"><strong>60%</strong><br>Less deployment time</td>
+<td align="center" width="33%"><strong>≈80%</strong><br>Less manual SQL work</td>
+<td align="center" width="33%"><strong>40%</strong><br>Lower dashboard load</td>
+</tr>
+</table>
 
 - **AI Document Assistant** — Built natural-language search and chat for documents, spreadsheets, images, and audio using OCR, vector search, background jobs, and streamed answers.
 - **Distributed MySQL ETL** — Consolidated four remote databases with SSH tunnels and scheduled batches. Managed Docker deployments and cut deployment time by **60%**.
@@ -50,15 +60,25 @@ I build enterprise software for construction teams in Japan, including AI docume
 
 ## Projects
 
-<details><summary><strong>Database Analyzer</strong></summary><p>Browse schemas, check data quality, and export schema context for AI tools.</p><p><a href="https://github.com/ShivankarMehta/DBanalyzer">View repository</a></p></details>
-<details><summary><strong>LangGraph Chat</strong></summary><p>A chat prototype exploring LangGraph workflows.</p><p><a href="https://github.com/ShivankarMehta/Langraphchat-">View repository</a></p></details>
+<table>
+<tr>
+<td width="50%" valign="top"><sub>DATABASE TOOLS</sub><br><strong><a href="https://github.com/ShivankarMehta/DBanalyzer">Database Analyzer</a></strong><p>Browse schemas, check data quality, and export schema context for AI tools.</p></td>
+<td width="50%" valign="top"><sub>AI WORKFLOWS</sub><br><strong><a href="https://github.com/ShivankarMehta/Langraphchat-">LangGraph Chat</a></strong><p>A chat prototype exploring LangGraph workflows.</p></td>
+</tr>
+</table>
 
 ### Earlier projects
 
-<details><summary><strong>Collaborative Editor</strong></summary><p>Document collaboration with Quill and Socket.IO.</p><p><a href="https://github.com/ShivankarMehta/Doc_socket.io-quill">View repository</a></p></details>
-<details><summary><strong>Real-Time Communication</strong></summary><p>Webhook, polling, and WebSocket examples.</p><p><a href="https://github.com/ShivankarMehta/Webhook-Polling-webSocket">View repository</a></p></details>
-<details><summary><strong>Code Snippet App</strong></summary><p>Node.js microservices for snippets and comments.</p><p><a href="https://github.com/ShivankarMehta/microservice_code_snippet_project">View repository</a></p></details>
-<details><summary><strong>Node.js Authentication</strong></summary><p>Authentication and access control in Node.js.</p><p><a href="https://github.com/ShivankarMehta/nodeauth_complete">View repository</a></p></details>
+<table>
+<tr>
+<td width="50%" valign="top"><sub>2025 · COLLABORATION</sub><br><strong><a href="https://github.com/ShivankarMehta/Doc_socket.io-quill">Collaborative Editor</a></strong><p>Document collaboration with Quill and Socket.IO.</p></td>
+<td width="50%" valign="top"><sub>2025 · REAL-TIME SYSTEMS</sub><br><strong><a href="https://github.com/ShivankarMehta/Webhook-Polling-webSocket">Real-Time Communication</a></strong><p>Webhook, polling, and WebSocket examples.</p></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><sub>2025 · MICROSERVICES</sub><br><strong><a href="https://github.com/ShivankarMehta/microservice_code_snippet_project">Code Snippet App</a></strong><p>Node.js microservices for snippets and comments.</p></td>
+<td width="50%" valign="top"><sub>2024 · NODE.JS</sub><br><strong><a href="https://github.com/ShivankarMehta/nodeauth_complete">Node.js Authentication</a></strong><p>Authentication and access control in Node.js.</p></td>
+</tr>
+</table>
 
 <a name="tools"></a>
 

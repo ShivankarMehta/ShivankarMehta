@@ -1,10 +1,10 @@
 <p align="right"><a href="https://github.com/ShivankarMehta">English</a> · <strong>日本語</strong></p>
 
-<h1 align="center">シヴァンカル・メータ</h1>
+<h1 align="center">🗻 シヴァンカル・メータ</h1>
 
 <p align="center">
   <strong>シニアソフトウェアエンジニア（チーフ）</strong><br>
-  Standard Force Corporation · 日本
+  Standard Force Corporation · 日本<br><em>建設業務を支えるソフトウェア開発</em>
 </p>
 
 <p align="center">
@@ -35,11 +35,21 @@
 
 ## 受賞歴
 
-<p><strong>2026年 · 優秀社員賞</strong><br><strong>2025年 · 社長賞</strong></p>
+> [!NOTE]
+> **2026年 優秀社員賞**<br>
+> **2025年 社長賞**
 
 <a name="work"></a>
 
 ## 開発実績
+
+<table>
+<tr>
+<td align="center" width="33%"><strong>60%</strong><br>デプロイ時間を短縮</td>
+<td align="center" width="33%"><strong>≈80%</strong><br>SQL実行の手作業を削減</td>
+<td align="center" width="33%"><strong>40%</strong><br>ダッシュボードの負荷を削減</td>
+</tr>
+</table>
 
 - **AI文書アシスタント** — 文書・表計算ファイル・画像・音声に対して自然言語で検索・質問できる仕組みを開発。OCR、ベクトル検索、バックグラウンド処理を組み合わせ、回答を逐次表示します。
 - **データ連携基盤** — SSHトンネルと定期バッチ処理で4つのリモートデータベースを統合。Dockerを使ったデプロイの運用を担当し、所要時間を **60%短縮** しました。
@@ -50,15 +60,25 @@
 
 ## 個人開発
 
-<details><summary><strong>データベース分析</strong></summary><p>スキーマ検索・データ品質チェック・AI向けエクスポート</p><p><a href="https://github.com/ShivankarMehta/DBanalyzer">リポジトリを見る</a></p></details>
-<details><summary><strong>チャット実装</strong></summary><p>LangGraphを使ったチャット処理の試作</p><p><a href="https://github.com/ShivankarMehta/Langraphchat-">リポジトリを見る</a></p></details>
+<table>
+<tr>
+<td width="50%" valign="top"><sub>データベース</sub><br><strong><a href="https://github.com/ShivankarMehta/DBanalyzer">データベース分析</a></strong><p>スキーマ検索・データ品質チェック・AI向けエクスポート</p></td>
+<td width="50%" valign="top"><sub>AIワークフロー</sub><br><strong><a href="https://github.com/ShivankarMehta/Langraphchat-">チャット実装</a></strong><p>LangGraphを使ったチャット処理の試作</p></td>
+</tr>
+</table>
 
 ### 過去の制作
 
-<details><summary><strong>共同編集エディター</strong></summary><p>QuillとSocket.IOを使った文書の共同編集</p><p><a href="https://github.com/ShivankarMehta/Doc_socket.io-quill">リポジトリを見る</a></p></details>
-<details><summary><strong>リアルタイム通信</strong></summary><p>Webhook・ポーリング・WebSocketの実装例</p><p><a href="https://github.com/ShivankarMehta/Webhook-Polling-webSocket">リポジトリを見る</a></p></details>
-<details><summary><strong>コード共有アプリ</strong></summary><p>スニペットとコメントを別サービスで扱うNode.jsアプリ</p><p><a href="https://github.com/ShivankarMehta/microservice_code_snippet_project">リポジトリを見る</a></p></details>
-<details><summary><strong>認証・認可</strong></summary><p>Node.jsを使った認証とアクセス制御の実装</p><p><a href="https://github.com/ShivankarMehta/nodeauth_complete">リポジトリを見る</a></p></details>
+<table>
+<tr>
+<td width="50%" valign="top"><sub>2025年 · 共同編集</sub><br><strong><a href="https://github.com/ShivankarMehta/Doc_socket.io-quill">共同編集エディター</a></strong><p>QuillとSocket.IOを使った文書の共同編集</p></td>
+<td width="50%" valign="top"><sub>2025年 · 通信方式</sub><br><strong><a href="https://github.com/ShivankarMehta/Webhook-Polling-webSocket">リアルタイム通信</a></strong><p>Webhook・ポーリング・WebSocketの実装例</p></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><sub>2025年 · マイクロサービス</sub><br><strong><a href="https://github.com/ShivankarMehta/microservice_code_snippet_project">コード共有アプリ</a></strong><p>スニペットとコメントを別サービスで扱うNode.jsアプリ</p></td>
+<td width="50%" valign="top"><sub>2024年 · Node.js</sub><br><strong><a href="https://github.com/ShivankarMehta/nodeauth_complete">認証・認可</a></strong><p>Node.jsを使った認証とアクセス制御の実装</p></td>
+</tr>
+</table>
 
 <a name="tools"></a>
 

@@ -18,9 +18,9 @@
 <p align="center">
   <a href="#about">自己紹介</a>
   &nbsp;·&nbsp;
-  <a href="#work">開発実績</a>
+  <a href="#projects">プロジェクト</a>
   &nbsp;·&nbsp;
-  <a href="#projects">個人開発</a>
+  <a href="#work">成果</a>
   &nbsp;·&nbsp;
   <a href="#tools">技術スタック</a>
 </p>
@@ -39,44 +39,34 @@
 > **2026年 優秀社員賞**<br>
 > **2025年 社長賞**
 
+<a name="projects"></a>
+
+## 主なプロジェクト
+
+<table>
+<tr>
+<td width="50%" valign="top"><sub>文書AI</sub><br><strong>CHiE · 文書インテリジェンス</strong><p>数GB規模のPDFの再開可能な取り込み、意味検索、資料に基づくAIチャット。</p><a href="https://shivankarportfolio.netlify.app/#case-studies">ポートフォリオの事例を見る</a></td>
+<td width="50%" valign="top"><sub>データ連携</sub><br><strong>分散ETL基盤</strong><p>SSHトンネルと定期同期で4つのリモートMySQLデータベースを統合。</p><a href="https://shivankarportfolio.netlify.app/#case-studies">ポートフォリオの事例を見る</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><sub>業務システム</sub><br><strong>建設業務管理システム</strong><p>5社向けの予算アラート、財務管理、コンプライアンス監視。</p><a href="https://shivankarportfolio.netlify.app/#case-studies">ポートフォリオの事例を見る</a></td>
+<td width="50%" valign="top"><sub>読み取り専用データアクセス</sub><br><strong>業務データベースMCPサーバー</strong><p>読み取り専用のMCPとREST APIを通じ、日英の自然言語で業務データを参照。</p><a href="https://shivankarportfolio.netlify.app/#case-studies">ポートフォリオの事例を見る</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><sub>データベース</sub><br><strong>データベース分析ツール</strong><p>スキーマの検索、データ品質チェック、AIツール向けの情報出力。</p><a href="https://github.com/ShivankarMehta/DBanalyzer">GitHub</a></td>
+<td width="50%" valign="top"><sub>リアルタイム共同編集</sub><br><strong>共同編集エディター</strong><p>QuillとSocket.IOを使ったリアルタイム文書共同編集の試作。</p><a href="https://github.com/ShivankarMehta/Doc_socket.io-quill">GitHub</a></td>
+</tr>
+</table>
+
 <a name="work"></a>
 
-## 開発実績
+## 開発による成果
 
 <table>
 <tr>
 <td align="center" width="33%"><strong>60%</strong><br>デプロイ時間を短縮</td>
 <td align="center" width="33%"><strong>≈80%</strong><br>SQL実行の手作業を削減</td>
 <td align="center" width="33%"><strong>40%</strong><br>ダッシュボードの負荷を削減</td>
-</tr>
-</table>
-
-- **AI文書アシスタント** — 文書・表計算ファイル・画像・音声に対して自然言語で検索・質問できる仕組みを開発。OCR、ベクトル検索、バックグラウンド処理を組み合わせ、回答を逐次表示します。
-- **データ連携基盤** — SSHトンネルと定期バッチ処理で4つのリモートデータベースを統合。Dockerを使ったデプロイの運用を担当し、所要時間を **60%短縮** しました。
-- **SQL一括実行ツール** — 同一スキーマを持つ複数のデータベースに対し、一つの画面からSQLを実行できるツールを開発。手作業を **約80%削減** しました。
-- **建設業向け業務システム** — 5社に予算アラート、財務管理、コンプライアンス監視を提供。Redisキャッシュでダッシュボードの負荷を **40%削減** しました。
-
-<a name="projects"></a>
-
-## 個人開発
-
-<table>
-<tr>
-<td width="50%" valign="top"><sub>データベース</sub><br><strong><a href="https://github.com/ShivankarMehta/DBanalyzer">データベース分析</a></strong><p>スキーマ検索・データ品質チェック・AI向けエクスポート</p></td>
-<td width="50%" valign="top"><sub>AIワークフロー</sub><br><strong><a href="https://github.com/ShivankarMehta/Langraphchat-">チャット実装</a></strong><p>LangGraphを使ったチャット処理の試作</p></td>
-</tr>
-</table>
-
-### 過去の制作
-
-<table>
-<tr>
-<td width="50%" valign="top"><sub>2025年 · 共同編集</sub><br><strong><a href="https://github.com/ShivankarMehta/Doc_socket.io-quill">共同編集エディター</a></strong><p>QuillとSocket.IOを使った文書の共同編集</p></td>
-<td width="50%" valign="top"><sub>2025年 · 通信方式</sub><br><strong><a href="https://github.com/ShivankarMehta/Webhook-Polling-webSocket">リアルタイム通信</a></strong><p>Webhook・ポーリング・WebSocketの実装例</p></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><sub>2025年 · マイクロサービス</sub><br><strong><a href="https://github.com/ShivankarMehta/microservice_code_snippet_project">コード共有アプリ</a></strong><p>スニペットとコメントを別サービスで扱うNode.jsアプリ</p></td>
-<td width="50%" valign="top"><sub>2024年 · Node.js</sub><br><strong><a href="https://github.com/ShivankarMehta/nodeauth_complete">認証・認可</a></strong><p>Node.jsを使った認証とアクセス制御の実装</p></td>
 </tr>
 </table>
 

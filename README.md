@@ -18,9 +18,9 @@
 <p align="center">
   <a href="#about">About</a>
   &nbsp;·&nbsp;
-  <a href="#work">Work</a>
-  &nbsp;·&nbsp;
   <a href="#projects">Projects</a>
+  &nbsp;·&nbsp;
+  <a href="#work">Impact</a>
   &nbsp;·&nbsp;
   <a href="#tools">Tools</a>
 </p>
@@ -39,44 +39,34 @@ I build enterprise software for construction teams in Japan, including AI docume
 > **2026 · Outstanding Employee Award**<br>
 > **2025 · President’s Award**
 
+<a name="projects"></a>
+
+## Selected projects
+
+<table>
+<tr>
+<td width="50%" valign="top"><sub>DOCUMENT INTELLIGENCE</sub><br><strong>CHiE · Document Intelligence</strong><p>Resumable multi-GB PDF ingestion, semantic retrieval, and grounded AI chat.</p><a href="https://shivankarportfolio.netlify.app/#case-studies">Portfolio case studies</a></td>
+<td width="50%" valign="top"><sub>DATA INTEGRATION</sub><br><strong>Distributed ETL Pipeline</strong><p>Unified four remote MySQL databases through SSH tunnels and scheduled synchronization.</p><a href="https://shivankarportfolio.netlify.app/#case-studies">Portfolio case studies</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><sub>ENTERPRISE SOFTWARE</sub><br><strong>Construction Management System</strong><p>Budget alerts, financial tracking, and compliance monitoring for five client organizations.</p><a href="https://shivankarportfolio.netlify.app/#case-studies">Portfolio case studies</a></td>
+<td width="50%" valign="top"><sub>READ-ONLY DATA ACCESS</sub><br><strong>Business Database MCP Server</strong><p>Bilingual natural-language access to operational data through read-only MCP and REST endpoints.</p><a href="https://shivankarportfolio.netlify.app/#case-studies">Portfolio case studies</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><sub>DATABASE TOOLING</sub><br><strong>Database Analyzer</strong><p>Search schemas, check data quality, and export schema context for AI tools.</p><a href="https://github.com/ShivankarMehta/DBanalyzer">GitHub</a></td>
+<td width="50%" valign="top"><sub>REAL-TIME COLLABORATION</sub><br><strong>Collaborative Editor</strong><p>A Quill and Socket.IO prototype for real-time document editing.</p><a href="https://github.com/ShivankarMehta/Doc_socket.io-quill">GitHub</a></td>
+</tr>
+</table>
+
 <a name="work"></a>
 
-## Work
+## Engineering impact
 
 <table>
 <tr>
 <td align="center" width="33%"><strong>60%</strong><br>Less deployment time</td>
 <td align="center" width="33%"><strong>≈80%</strong><br>Less manual SQL work</td>
 <td align="center" width="33%"><strong>40%</strong><br>Lower dashboard load</td>
-</tr>
-</table>
-
-- **AI Document Assistant** — Built natural-language search and chat for documents, spreadsheets, images, and audio using OCR, vector search, background jobs, and streamed answers.
-- **Distributed MySQL ETL** — Consolidated four remote databases with SSH tunnels and scheduled batches. Managed Docker deployments and cut deployment time by **60%**.
-- **Centralized MySQL Query Runner** — Built one interface for SQL across databases with matching schemas, reducing manual query execution effort by **about 80%**.
-- **Construction management and reporting** — Delivered budget alerts, financial tracking, and compliance monitoring for five client organizations. Reduced dashboard load by **40%** with Redis caching.
-
-<a name="projects"></a>
-
-## Projects
-
-<table>
-<tr>
-<td width="50%" valign="top"><sub>DATABASE TOOLS</sub><br><strong><a href="https://github.com/ShivankarMehta/DBanalyzer">Database Analyzer</a></strong><p>Browse schemas, check data quality, and export schema context for AI tools.</p></td>
-<td width="50%" valign="top"><sub>AI WORKFLOWS</sub><br><strong><a href="https://github.com/ShivankarMehta/Langraphchat-">LangGraph Chat</a></strong><p>A chat prototype exploring LangGraph workflows.</p></td>
-</tr>
-</table>
-
-### Earlier projects
-
-<table>
-<tr>
-<td width="50%" valign="top"><sub>2025 · COLLABORATION</sub><br><strong><a href="https://github.com/ShivankarMehta/Doc_socket.io-quill">Collaborative Editor</a></strong><p>Document collaboration with Quill and Socket.IO.</p></td>
-<td width="50%" valign="top"><sub>2025 · REAL-TIME SYSTEMS</sub><br><strong><a href="https://github.com/ShivankarMehta/Webhook-Polling-webSocket">Real-Time Communication</a></strong><p>Webhook, polling, and WebSocket examples.</p></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><sub>2025 · MICROSERVICES</sub><br><strong><a href="https://github.com/ShivankarMehta/microservice_code_snippet_project">Code Snippet App</a></strong><p>Node.js microservices for snippets and comments.</p></td>
-<td width="50%" valign="top"><sub>2024 · NODE.JS</sub><br><strong><a href="https://github.com/ShivankarMehta/nodeauth_complete">Node.js Authentication</a></strong><p>Authentication and access control in Node.js.</p></td>
 </tr>
 </table>
 

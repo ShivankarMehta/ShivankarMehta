@@ -15,7 +15,20 @@
   <a href="mailto:shivankarmehta60@gmail.com"><img src="https://img.shields.io/badge/Email-16354A?style=flat-square" alt="Email · お問い合わせ"></a>
 </p>
 
+<p align="center">
+  <a href="#about">自己紹介 / About</a>
+  &nbsp;·&nbsp;
+  <a href="#work">開発実績 / Work</a>
+  &nbsp;·&nbsp;
+  <a href="#projects">個人開発 / Projects</a>
+  &nbsp;·&nbsp;
+  <a href="#tools">技術 / Stack</a>
+</p>
+
 ---
+
+<a name="about"></a>
+
 
 ## 自己紹介｜About
 
@@ -25,8 +38,12 @@ I build enterprise software for construction teams in Japan, including document 
 
 ## 受賞歴｜Recognition
 
-- **2026年　優秀社員賞** · Outstanding Employee Award
-- **2025年　社長賞** · President’s Award · LTÜ / Standard Force Corporation
+<p align="center">
+  <img src="./assets/awards-panel.png" width="100%" alt="2026 Outstanding Employee Award (優秀社員賞) and 2025 President’s Award (社長賞), LTÜ / Standard Force Corporation.">
+</p>
+
+<a name="work"></a>
+
 
 ## 開発実績｜Engineering work
 
@@ -54,34 +71,31 @@ I build enterprise software for construction teams in Japan, including document 
 
   *Delivered reporting and controls for five client organizations and reduced dashboard load by **40%** with Redis caching.*
 
-## 個人開発｜Public projects
+<a name="projects"></a>
 
-### データベース分析 · Database Analyzer
+## 個人開発｜Project gallery
 
-データベースの構造を検索し、データ品質を確認。AIツールに渡せる形式でスキーマ情報を出力できます。\
-
-*Browse database schemas, check data quality, and export schema context for AI tools.* [GitHub](https://github.com/ShivankarMehta/DBanalyzer)
-
-### チャット実装 · LangGraph Chat
-
-LangGraphでチャットの処理フローを組み立てる試作です。\
-
-*A chat prototype for exploring LangGraph workflows.* [GitHub](https://github.com/ShivankarMehta/Langraphchat-)
+<table>
+<tr>
+  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/DBanalyzer"><img src="./assets/card-database.png" width="400" alt="Open Database Analyzer on GitHub"></a><br><sub lang="ja">スキーマ検索・データ品質チェック・AI向けエクスポート</sub></td>
+  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/Langraphchat-"><img src="./assets/card-langgraph.png" width="400" alt="Open LangGraph Chat on GitHub"></a><br><sub lang="ja">LangGraphでチャットの処理フローを試作</sub></td>
+</tr>
+</table>
 
 ### 過去の制作｜Earlier projects
 
-- **2025年　共同編集エディター · Collaborative Editor**\
+<table>
+<tr>
+  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/Doc_socket.io-quill"><img src="./assets/card-editor.png" width="400" alt="Open Collaborative Editor on GitHub"></a><br><sub lang="ja">QuillとSocket.IOを使った文書の共同編集</sub></td>
+  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/Webhook-Polling-webSocket"><img src="./assets/card-realtime.png" width="400" alt="Open Real-Time Communication Examples on GitHub"></a><br><sub lang="ja">Webhook・ポーリング・WebSocketの実装例</sub></td>
+</tr>
+<tr>
+  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/microservice_code_snippet_project"><img src="./assets/card-snippets.png" width="400" alt="Open Code Snippet App on GitHub"></a><br><sub lang="ja">コードとコメントを別サービスで扱うNode.jsアプリ</sub></td>
+  <td width="50%" valign="top"><a href="https://github.com/ShivankarMehta/nodeauth_complete"><img src="./assets/card-auth.png" width="400" alt="Open Node.js Authentication on GitHub"></a><br><sub lang="ja">Node.jsで認証とアクセス制御を実装</sub></td>
+</tr>
+</table>
 
-  QuillとSocket.IOを使った文書の共同編集。 [GitHub](https://github.com/ShivankarMehta/Doc_socket.io-quill)
-- **2025年　リアルタイム通信 · Real-Time Communication Examples**\
-
-  Webhook、ポーリング、WebSocketで更新を受け取る仕組みの実装例。 [GitHub](https://github.com/ShivankarMehta/Webhook-Polling-webSocket)
-- **2025年　コード共有 · Code Snippet App**\
-
-  コードスニペットとコメントを別々のサービスで扱うNode.jsアプリ。 [GitHub](https://github.com/ShivankarMehta/microservice_code_snippet_project)
-- **2024年　認証・認可 · Node.js Authentication**\
-
-  Node.jsで認証とアクセス制御を試したプロジェクト。 [GitHub](https://github.com/ShivankarMehta/nodeauth_complete)
+<a name="tools"></a>
 
 ## 技術スタック｜Tools
 

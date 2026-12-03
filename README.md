@@ -7,7 +7,7 @@
   <img src="./assets/japan-banner.png" width="100%" alt="Mount Fuji and an indigo cityscape in a Japanese woodblock-inspired banner.">
 </p>
 
-<h1 align="center">🗻 Shivankar Mehta</h1>
+<h1 align="center">Shivankar Mehta</h1>
 
 <p align="center">
   <strong>Senior Software Engineer</strong><br>
